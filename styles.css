@@ -32,11 +32,7 @@ header {
 }
 
 /* The crane is drawn past its viewBox: the mast runs down behind the screenshots. */
-.crane { display: block; width: min(100%, 52rem); height: auto; overflow: visible; fill: currentColor; }
-.steel { fill: none; stroke: currentColor; stroke-width: 4; stroke-linejoin: round; }
-.glass { fill: var(--yellow); }
-.grab { fill: transparent; }
-.load { transform-box: view-box; transform-origin: 669px 90px; }
+.crane { display: block; width: min(100%, 52rem); height: auto; }
 
 .status {
   max-width: min(24em, 88%);

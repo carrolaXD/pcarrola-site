@@ -25,7 +25,7 @@ function step(now) {
   }
   const settled = Math.abs(angle) < 0.03 && Math.abs(speed) < 0.1;
   if (settled) angle = speed = 0;
-  load.style.transform = settled ? "" : `rotate(${angle.toFixed(3)}deg)`;
+  load.setAttribute("transform", `rotate(${angle.toFixed(3)} 669 90)`);
   frame = settled ? 0 : requestAnimationFrame(step);
 }
 
@@ -48,7 +48,7 @@ still.addEventListener("change", () => {
   if (!still.matches) return;
   cancelAnimationFrame(frame);
   frame = angle = speed = 0;
-  load.style.transform = "";
+  load.removeAttribute("transform");
 });
 
 push(-19);
