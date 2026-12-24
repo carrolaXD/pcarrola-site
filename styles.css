@@ -26,20 +26,20 @@ body {
 .wrap { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
 
 header {
+  overflow: hidden;
   background: var(--yellow);
-  padding-block: clamp(3rem, 8vw, 6.5rem) calc(var(--overlap) + clamp(2.5rem, 5vw, 4rem));
+  padding-block: clamp(1.75rem, 3.5vw, 3rem) calc(var(--overlap) + clamp(2.5rem, 4vw, 3.5rem));
 }
 
-h1 {
-  font-size: clamp(3.25rem, 12.5vw, 10.5rem);
-  font-weight: 800;
-  line-height: .9;
-  letter-spacing: -.045em;
-  margin-left: -.04em;
-}
+/* The crane is drawn past its viewBox: the mast runs down behind the screenshots. */
+.crane { display: block; width: min(100%, 52rem); height: auto; overflow: visible; fill: currentColor; }
+.steel { fill: none; stroke: currentColor; stroke-width: 4; stroke-linejoin: round; }
+.glass { fill: var(--yellow); }
+.grab { fill: transparent; }
+.load { transform-box: view-box; transform-origin: 669px 90px; }
 
 .status {
-  max-width: 24em;
+  max-width: min(24em, 88%);
   margin-top: clamp(1.5rem, 3vw, 2.25rem);
   font-size: clamp(1.375rem, 2.6vw, 2rem);
   font-weight: 500;
@@ -48,9 +48,10 @@ h1 {
   text-wrap: balance;
 }
 
-.status strong { font-weight: 800; }
+.status strong { display: block; font-weight: 800; }
 
 .projects {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(1.5rem, 3vw, 2.5rem);
@@ -71,6 +72,11 @@ h2 + p { max-width: 34em; margin-top: .5rem; color: var(--muted); }
   font-weight: 600;
   text-decoration: underline var(--yellow) 3px;
   text-underline-offset: .3em;
+}
+
+.tape {
+  height: 1.5rem;
+  background: repeating-linear-gradient(-45deg, var(--ink) 0 1.5rem, var(--yellow) 1.5rem 3rem);
 }
 
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
