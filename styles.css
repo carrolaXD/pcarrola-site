@@ -70,11 +70,6 @@ h2 + p { max-width: 34em; margin-top: .5rem; color: var(--muted); }
   text-underline-offset: .3em;
 }
 
-.tape {
-  height: 1.5rem;
-  background: repeating-linear-gradient(-45deg, var(--ink) 0 1.5rem, var(--yellow) 1.5rem 3rem);
-}
-
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
 
 @media (hover: hover) {
